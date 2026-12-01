@@ -19,29 +19,25 @@
     <header class="hero">
       <h1>Tianzhu Wang <span lang="zh-Hans">王天竹</span></h1>
       <p class="lead">I work on serving systems for interactive world models and streaming video generation, with a focus on inference runtimes, scheduling, and long-running generation sessions.</p>
-      <p>M.S. student at USTC · <a href="https://github.com/vllm-project/vllm-omni/blob/main/.github/CODEOWNERS">vLLM-Omni committer</a></p>
+      <p>M.S. student at USTC · <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni committer</a></p>
     </header>
     <section>
       <h2>Selected open-source work</h2>
       <article>
-        <h3>Interactive world models</h3>
-        <p>Added Ulysses sequence parallelism to LingBot World and bounded KV metadata for long rollouts. <a href="https://github.com/vllm-project/vllm-omni/pull/6841">Sequence parallelism</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/7498">KV metadata</a></p>
+        <h3>Hy-Nomas inference optimization</h3>
+        <p>Led end-to-end inference optimization for Hy-Nomas. I parallelized PixelUMM decode windows and collaborated on decoder kernels, GPU pixel processing, and regional compilation. Together, these changes reduced end-to-end latency by <strong>57.8%</strong> in a fixed benchmark. <a href="https://github.com/vllm-project/vllm-omni/pull/9961">Parallel decoding</a> · <a href="https://hy-nomas-optimization-b3eec.luminouspier1.chatgpt.site/assets/cumulative-latest-20261117/">Benchmark</a></p>
       </article>
       <article>
-        <h3>Streaming video generation</h3>
-        <p>Added playback backpressure and paced interaction timing for diffusion streams. Integrated Hy-Nomas-Diffusers with bounded autoregressive streaming and parallelized PixelUMM decode windows. <a href="https://github.com/vllm-project/vllm-omni/pull/8721">Backpressure</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/8952">Interaction timing</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/9338">Hy-Nomas</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/9961">Parallel decoding</a></p>
-      </article>
-      <article>
-        <h3>LingBot-Video inference</h3>
-        <p>Integrated Dense 1.3B and MoE 30B-A3B variants into vLLM-Omni and extended generation mode support. <a href="https://github.com/vllm-project/vllm-omni/pull/5035">Model integration</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/5311">Generation modes</a></p>
+        <h3>AR-Diffusion runtime refactor</h3>
+        <p>Contribute to moving chunk execution and streaming output into the main Diffusion runtime while preserving session history across requests and the KV cache lifecycle. <a href="https://github.com/vllm-project/vllm-omni/issues/11195">Runtime design</a></p>
       </article>
     </section>
     <section>
       <h2>Experience and research</h2>
       <article>
         <h3>AI Infrastructure Intern, Huawei</h3>
-        <p class="time">July–September 2026</p>
-        <p>Developed model integration and inference optimizations in vLLM-Omni and worked on the streaming generation runtime for LingBot World 2.0.</p>
+        <p class="time">July–December 2026</p>
+        <p>Explored inference serving for interactive world models, helped integrate LingBot-Video, and added Ulysses sequence parallelism to LingBot World 2.0. Implemented playback-driven backpressure to pace inference against the client playhead and bound buffered output. <a href="https://github.com/vllm-project/vllm-omni/pull/6841">Sequence parallelism</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/8721">Backpressure</a></p>
       </article>
       <article>
         <h3>Multimodal generation serving</h3>
@@ -56,11 +52,13 @@
     <section>
       <h2>Education and awards</h2>
       <ul>
+        <li>First prize, 2026 Huawei Hackathon Software Challenge</li>
         <li>University of Science and Technology of China · M.S. in Data Science, 2025–present</li>
         <li>Shandong University · B.S., Taishan College (Computer Science), 2021–2025 · Outstanding Graduate</li>
         <li>ICPC regional gold medals, Shenyang (15th, 2025) and Hangzhou (26th, 2024)</li>
-        <li>CCPC Harbin gold medal (20th, 2024), Shandong Provincial ICPC gold medal (3rd, 2023), and NOIP First Prize (2019)</li>
+        <li>CCPC Harbin gold medal (20th, 2024), 13th ICPC Shandong Provincial Contest gold medal (3rd, 2023), and NOIP First Prize (2019)</li>
       </ul>
+      <p>Team project: <a href="https://github.com/wtz2333/SDU-TCS_XCPC_template">SDU-TCS competitive programming handbook</a></p>
     </section>
   </main>
   <footer>Tianzhu Wang</footer>

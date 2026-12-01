@@ -19,29 +19,25 @@
     <header class="hero">
       <h1>王天竹 <span lang="en">Tianzhu Wang</span></h1>
       <p class="lead">我研究交互式世界模型与流式视频生成的推理服务，关注推理运行时、在线调度和长时序生成会话。</p>
-      <p>中国科学技术大学硕士生 · <a href="https://github.com/vllm-project/vllm-omni/blob/main/.github/CODEOWNERS">vLLM-Omni Committer</a></p>
+      <p>中国科学技术大学硕士生 · <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni Committer</a></p>
     </header>
     <section>
       <h2>开源贡献</h2>
       <article>
-        <h3>交互式世界模型</h3>
-        <p>为 LingBot World 接入 Ulysses 序列并行，并限制长时序生成中的 KV 元数据增长。<a href="https://github.com/vllm-project/vllm-omni/pull/6841">序列并行</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/7498">KV 元数据</a></p>
+        <h3>Hy-Nomas 推理优化</h3>
+        <p>主导 Hy-Nomas 的端到端推理优化，实现 PixelUMM 解码窗口并行，并与团队协作优化解码内核、GPU 像素处理和区域编译。整套优化让固定测试的端到端延迟降低 <strong>57.8%</strong>。<a href="https://github.com/vllm-project/vllm-omni/pull/9961">并行解码</a> · <a href="https://hy-nomas-optimization-b3eec.luminouspier1.chatgpt.site/assets/cumulative-latest-20261117/">基准测试</a></p>
       </article>
       <article>
-        <h3>流式视频生成</h3>
-        <p>为扩散视频流实现播放背压与交互节奏控制。接入 Hy-Nomas-Diffusers 的有界自回归流式生成，并实现 PixelUMM 解码窗口并行。<a href="https://github.com/vllm-project/vllm-omni/pull/8721">播放背压</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/8952">交互节奏</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/9338">Hy-Nomas</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/9961">并行解码</a></p>
-      </article>
-      <article>
-        <h3>LingBot-Video 推理</h3>
-        <p>在 vLLM-Omni 中接入 Dense 1.3B 和 MoE 30B-A3B 模型，并扩展生成模式支持。<a href="https://github.com/vllm-project/vllm-omni/pull/5035">模型接入</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/5311">生成模式</a></p>
+        <h3>AR-Diffusion 运行时重构</h3>
+        <p>参与将分块执行和流式输出接入主 Diffusion 运行时，保留跨请求会话历史和 KV 缓存的生命周期语义。<a href="https://github.com/vllm-project/vllm-omni/issues/11195">运行时设计</a></p>
       </article>
     </section>
     <section>
       <h2>实习与科研</h2>
       <article>
         <h3>华为 AI Infra 实习生</h3>
-        <p class="time">2026.07–2026.09</p>
-        <p>参与 vLLM-Omni 的模型接入与推理优化，以及 LingBot World 2.0 流式生成运行时研发。</p>
+        <p class="time">2026.07–2026.12</p>
+        <p>探索交互式世界模型推理服务，参与 LingBot-Video 模型接入，并为 LingBot World 2.0 接入 Ulysses 序列并行。实现播放背压，让推理按客户端播放进度推进，限制生成超前和输出缓冲。<a href="https://github.com/vllm-project/vllm-omni/pull/6841">序列并行</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/8721">播放背压</a></p>
       </article>
       <article>
         <h3>多模态生成推理服务优化</h3>
@@ -56,11 +52,13 @@
     <section>
       <h2>教育与竞赛</h2>
       <ul>
+        <li>2026 华为 Hackathon 软件挑战赛一等奖</li>
         <li>中国科学技术大学 · 数据科学硕士，2025 年至今</li>
         <li>山东大学 · 泰山学堂（计算机）学士，2021–2025 年 · 山东大学优秀毕业生</li>
         <li>ICPC 区域赛金奖，沈阳站第 15 名（2025）、杭州站第 26 名（2024）</li>
-        <li>CCPC 哈尔滨站金奖第 20 名（2024）、山东省 ICPC 金奖第 3 名（2023）、NOIP 一等奖（2019）</li>
+        <li>CCPC 哈尔滨站金奖第 20 名（2024）、第 13 届 ICPC 山东省赛金奖第 3 名（2023）、NOIP 一等奖（2019）</li>
       </ul>
+      <p>团队共同维护：<a href="https://github.com/wtz2333/SDU-TCS_XCPC_template">SDU-TCS 算法竞赛手册</a></p>
     </section>
   </main>
   <footer>王天竹</footer>
