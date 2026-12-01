@@ -3,65 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tianzhu Wang, USTC graduate student and vLLM-Omni committer working on interactive world models and generative inference systems.">
-  <title>Tianzhu Wang · Generative Model Serving</title>
-  <link rel="stylesheet" href="/profile/style.css">
-  <link rel="alternate" hreflang="zh-Hans" href="/profile/zh/">
+  <meta name="description" content="Tianzhu Wang, M.S. student at USTC and vLLM-Omni committer working on inference systems for interactive world models and streaming video generation.">
+  <title>Tianzhu Wang | Generative Inference Systems</title>
+  <link rel="canonical" href="https://wtz2333.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232039a4'/%3E%3Cpath d='M8 11h16M16 11v13' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<div class="wrap">
-  <nav aria-label="Main navigation">
-    <a href="/" aria-current="page">Home</a>
-    <a href="https://github.com/wtz2333">GitHub</a>
-    <a href="/profile/zh/" lang="zh-Hans">中文</a>
-  </nav>
-  <main>
-    <header class="hero">
-      <h1>Tianzhu Wang <span lang="zh-Hans">王天竹</span></h1>
-      <p class="lead">I work on serving systems for interactive world models and streaming video generation, with a focus on inference runtimes, scheduling, and long-running generation sessions.</p>
-      <p>M.S. student at USTC · <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni committer</a></p>
-    </header>
-    <section>
-      <h2>Selected open-source work</h2>
-      <article>
-        <h3>Hy-Nomas inference optimization</h3>
-        <p>Led end-to-end inference optimization for Hy-Nomas. I parallelized PixelUMM decode windows and collaborated on decoder kernels, GPU pixel processing, and regional compilation. Together, these changes reduced end-to-end latency by <strong>57.8%</strong> in a fixed benchmark. <a href="https://github.com/vllm-project/vllm-omni/pull/9961">Parallel decoding</a> · <a href="https://hy-nomas-optimization-b3eec.luminouspier1.chatgpt.site/assets/cumulative-latest-20261117/">Benchmark</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Sidebar and stacked résumé sections adapted from Start Bootstrap – Resume (MIT). -->
+<nav class="navbar" id="sideNav" aria-label="Main">
+  <a class="navbar-brand" href="#about"><span class="monogram" aria-hidden="true">TW</span><span>Tianzhu Wang</span></a>
+  <ul class="navbar-nav">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Selected work</a></li>
+    <li><a href="#background">Background</a></li>
+  </ul>
+  <a class="nav-external" href="https://github.com/wtz2333">GitHub <span aria-hidden="true">↗</span></a>
+</nav>
+<main id="main" tabindex="-1">
+  <section class="resume-section hero" id="about" aria-labelledby="name">
+    <div class="hero-content">
+      <p class="eyebrow">GENERATIVE INFERENCE SYSTEMS</p>
+      <h1 id="name">Tianzhu Wang</h1>
+      <p class="lede">I build inference systems for interactive world models and streaming video generation. My work focuses on runtimes, scheduling, and long-running generation sessions.</p>
+      <p class="affiliation">M.S. student at USTC <span aria-hidden="true">/</span> <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni committer</a></p>
+      <div class="actions"><a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="secondary" href="https://github.com/wtz2333">GitHub <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 420 300" aria-hidden="true" focusable="false">
+      <defs>
+        <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M 0 18 V 0 H 18" fill="none" stroke="#d3def7" stroke-width="1"/></pattern>
+        <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#304fc4" stop-opacity=".18"/><stop offset="1" stop-color="#304fc4" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect x="12" y="16" width="396" height="268" rx="23" fill="#edf2ff"/>
+      <rect x="34" y="40" width="352" height="216" fill="url(#grid)"/>
+      <path d="M39 181 C78 181 78 121 117 121 S156 172 195 172 235 88 273 88 315 123 349 123 H380 V239 H39 Z" fill="url(#fade)"/>
+      <path d="M39 181 C78 181 78 121 117 121 S156 172 195 172 235 88 273 88 315 123 349 123 H380" fill="none" stroke="#2e4dbd" stroke-width="3" stroke-linecap="round"/>
+      <path d="M39 207 C85 207 81 189 117 189 S158 202 195 202 237 149 273 149 323 162 349 162 H380" fill="none" stroke="#7589d7" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round"/>
+      <g fill="#f8faff" stroke="#2e4dbd" stroke-width="3"><circle cx="117" cy="121" r="6"/><circle cx="195" cy="172" r="6"/><circle cx="273" cy="88" r="6"/><circle cx="349" cy="123" r="6"/></g>
+      <g font-family="monospace" font-size="10" font-weight="600" letter-spacing="1" fill="#465ba9"><text x="40" y="61">STREAMING INFERENCE</text><text x="40" y="247">FRAME 01</text><text x="315" y="247">FRAME 04</text></g>
+    </svg>
+  </section>
+
+  <section class="resume-section" id="work" aria-labelledby="work-title">
+    <header class="section-header"><p class="eyebrow">01 / PORTFOLIO</p><h2 id="work-title">Selected work</h2></header>
+    <div class="projects">
+      <article class="project featured">
+        <div><p class="project-tag">vLLM-Omni · Performance</p><h3>Hy-Nomas inference optimization</h3>
+        <p>I led the end-to-end optimization and parallelized PixelUMM decode windows. I also collaborated on decoder kernels, GPU pixel processing, and regional compilation.</p>
+        <p class="project-links"><a href="https://github.com/vllm-project/vllm-omni/pull/9961">Parallel decoding <span aria-hidden="true">↗</span></a><a href="https://hy-nomas-optimization-b3eec.luminouspier1.chatgpt.site/assets/cumulative-latest-20261117/">Benchmark <span aria-hidden="true">↗</span></a></p></div>
+        <div class="metric"><strong>−57.8%</strong><span>End-to-end latency in a fixed 253-frame benchmark, combined team optimizations</span></div>
       </article>
-      <article>
-        <h3>AR-Diffusion runtime refactor</h3>
-        <p>Contribute to moving chunk execution and streaming output into the main Diffusion runtime while preserving session history across requests and the KV cache lifecycle. <a href="https://github.com/vllm-project/vllm-omni/issues/11195">Runtime design</a></p>
+      <article class="project">
+        <p class="project-tag">vLLM-Omni · Runtime</p><h3>AR-Diffusion runtime refactor</h3>
+        <p>I contribute to moving chunk execution and streaming output into the main diffusion runtime while preserving session history across requests and managing the KV cache lifecycle.</p>
+        <p class="project-links"><a href="https://github.com/vllm-project/vllm-omni/issues/11195">Runtime design <span aria-hidden="true">↗</span></a></p>
       </article>
-    </section>
-    <section>
-      <h2>Experience and research</h2>
-      <article>
-        <h3>AI Infrastructure Intern, Huawei</h3>
-        <p class="time">July–December 2026</p>
-        <p>Explored inference serving for interactive world models, helped integrate LingBot-Video, and added Ulysses sequence parallelism to LingBot World 2.0. Implemented playback-driven backpressure to pace inference against the client playhead and bound buffered output. <a href="https://github.com/vllm-project/vllm-omni/pull/6841">Sequence parallelism</a> · <a href="https://github.com/vllm-project/vllm-omni/pull/8721">Backpressure</a></p>
+      <article class="project">
+        <p class="project-tag">Research · Edge RAG</p><h3>BP-Cache</h3>
+        <p>I co-authored an online caching algorithm that bypasses low-value vector retrievals and prioritizes cached entries by access cost and memory footprint. Published in <em>Acta Electronica Sinica</em> (2025).</p>
+        <p class="project-links"><a href="https://doi.org/10.12263/DZXB.20250461">Publication <span aria-hidden="true">↗</span></a></p>
       </article>
-      <article>
-        <h3>Multimodal generation serving</h3>
-        <p class="time">Huawei research challenge project · January–March 2026</p>
-        <p>Explored fine-grained execution, load-aware routing, and instance scheduling for diffusion and DiT workloads to reduce blocking and tail latency.</p>
+    </div>
+  </section>
+
+  <section class="resume-section" id="background" aria-labelledby="background-title">
+    <header class="section-header"><p class="eyebrow">02 / EXPERIENCE &amp; EDUCATION</p><h2 id="background-title">Background</h2></header>
+    <div class="timeline">
+      <article class="entry">
+        <p class="entry-date">Jul–Dec 2026</p>
+        <div><h3>AI Infrastructure Intern, Huawei</h3><p>Explored inference serving for interactive world models, helped integrate LingBot-Video, and added Ulysses sequence parallelism to LingBot World 2.0. I implemented playback-driven backpressure to keep generation paced to the client playhead and bound buffered output.</p>
+        <p class="project-links"><a href="https://github.com/vllm-project/vllm-omni/pull/6841">Sequence parallelism <span aria-hidden="true">↗</span></a><a href="https://github.com/vllm-project/vllm-omni/pull/8721">Backpressure <span aria-hidden="true">↗</span></a></p></div>
       </article>
-      <article>
-        <h3>BP-Cache for edge RAG</h3>
-        <p>Co-authored an online caching algorithm that bypasses low-value vector accesses and prioritizes cache entries by access cost and memory footprint. Published in <em>Acta Electronica Sinica</em>, 2025. <a href="https://doi.org/10.12263/DZXB.20250461">Paper</a></p>
+      <article class="entry">
+        <p class="entry-date">Jan–Mar 2026</p>
+        <div><h3>Multimodal generation serving</h3><p>Huawei research challenge project. Explored fine-grained execution, load-aware routing, and instance scheduling for diffusion and DiT workloads to reduce blocking and tail latency.</p></div>
       </article>
-    </section>
-    <section>
-      <h2>Education and awards</h2>
+      <article class="entry">
+        <p class="entry-date">2025–present</p>
+        <div><h3>University of Science and Technology of China</h3><p>M.S. in Data Science</p></div>
+      </article>
+      <article class="entry">
+        <p class="entry-date">2021–2025</p>
+        <div><h3>Shandong University</h3><p>B.S. in Computer Science, Taishan College · Outstanding Graduate</p></div>
+      </article>
+    </div>
+    <div class="awards">
+      <h3>Selected honors</h3>
       <ul>
         <li>First prize, 2026 Huawei Hackathon Software Challenge</li>
-        <li>University of Science and Technology of China · M.S. in Data Science, 2025–present</li>
-        <li>Shandong University · B.S., Taishan College (Computer Science), 2021–2025 · Outstanding Graduate</li>
-        <li>ICPC regional gold medals, Shenyang (15th, 2025) and Hangzhou (26th, 2024)</li>
-        <li>CCPC Harbin gold medal (20th, 2024), 13th ICPC Shandong Provincial Contest gold medal (3rd, 2023), and NOIP First Prize (2019)</li>
+        <li>ICPC regional gold medals: Shenyang (15th, 2025) and Hangzhou (26th, 2024)</li>
+        <li>CCPC Harbin gold medal (20th, 2024) and 13th ICPC Shandong Provincial Contest gold medal (3rd, 2023)</li>
+        <li>NOIP First Prize (2019)</li>
       </ul>
-      <p>Team project: <a href="https://github.com/wtz2333/SDU-TCS_XCPC_template">SDU-TCS competitive programming handbook</a></p>
-    </section>
-  </main>
-  <footer>Tianzhu Wang</footer>
-</div>
+      <p>Team project: <a href="https://github.com/wtz2333/SDU-TCS_XCPC_template">SDU-TCS competitive programming handbook <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+  <footer><span>Tianzhu Wang</span><a href="https://github.com/StartBootstrap/startbootstrap-resume">Template: Start Bootstrap Resume (MIT) <span aria-hidden="true">↗</span></a></footer>
+</main>
 </body>
 </html>
