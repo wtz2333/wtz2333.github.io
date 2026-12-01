@@ -1,31 +1,57 @@
 :root {
   color-scheme: light;
-  --ink: #242424;
-  --muted: #545454;
-  --link: #17477c;
-  --rule: #dedede;
-  font: 100%/1.64 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --text: #42484c;
+  --muted: #565e65;
+  --heading: #333a3f;
+  --line: #e5e9eb;
+  --link: #236d82;
+  font: 100%/1.56 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; color: var(--ink); background: #fff; }
-main { max-width: 49rem; margin-inline: auto; padding: clamp(2.1rem, 6vw, 4.6rem) clamp(1.25rem, 5vw, 2.3rem) 4rem; }
-h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; letter-spacing: -.022em; }
-h1 { font-size: clamp(2.55rem, 7vw, 3.6rem); font-weight: 500; margin: 0 0 .45rem; }
-h2 { font-size: 1.6rem; font-weight: 500; margin: 0 0 1rem; }
-h3 { font-size: 1rem; line-height: 1.5; margin: 0 0 .15rem; }
-p { margin: .58rem 0 0; }
-a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: .07em; }
-a:hover { color: #0e2d4f; text-decoration-thickness: .12em; }
-a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
-.affiliation, .byline, .venue { color: var(--muted); }
-.byline, .venue { margin-top: .05rem; font-size: .94rem; }
-nav { margin: .68rem 0 1.45rem; }
-.links { padding: 0; margin: .35rem 0 0; display: flex; gap: .1rem 1.15rem; flex-wrap: wrap; list-style: none; font-size: .92rem; }
-section { margin-top: 2rem; padding-top: 1.35rem; border-top: 1px solid var(--rule); }
-article + article { margin-top: 1.15rem; }
-.honors { margin: 0; padding-inline-start: 1.2rem; }
+body { margin: 0; color: var(--text); background: #fff; }
+.container { max-width: 79rem; margin-inline: auto; padding-inline: clamp(1.15rem, 4vw, 3rem); }
+a { color: var(--link); text-underline-offset: .14em; }
+a:hover { color: #17475a; text-decoration-thickness: .13em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: .2em; }
+.skip-link { position: absolute; top: .65rem; left: 1rem; padding: .4rem .65rem; background: #fff; transform: translateY(-200%); }
+.skip-link:focus { transform: none; }
+.masthead { border-bottom: 1px solid var(--line); }
+.nav-links, .profile-links, .links { list-style: none; margin: 0; padding: 0; }
+.nav-links { display: flex; flex-wrap: wrap; gap: .2rem clamp(.85rem, 4vw, 2.9rem); align-items: center; padding-block: 1.35rem; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: .94rem; }
+.nav-links a:hover, .nav-links a:focus-visible { text-decoration: underline; }
+.nav-links .home-link { color: var(--heading); font-weight: 700; }
+.layout { display: grid; grid-template-columns: minmax(9.5rem, 12rem) minmax(0, 48rem); align-items: start; gap: clamp(2rem, 5vw, 4rem); padding-block: 2.25rem 4.75rem; }
+.profile { padding-top: .26rem; font-size: .89rem; color: var(--muted); }
+.profile h2 { border: 0; padding: 0; color: var(--heading); font-size: 1.06rem; margin: 0 0 .45rem; }
+.profile p { margin: 0 0 1.05rem; }
+.profile-links li + li { margin-top: .35rem; }
+.profile-links a { text-decoration: none; }
+.profile-links a:hover { text-decoration: underline; }
+.github-nav { display: none; }
+h1, h2, h3 { color: var(--heading); line-height: 1.27; }
+h1 { font-size: clamp(1.7rem, 4vw, 2rem); margin: 0; letter-spacing: -.018em; }
+h2 { border-bottom: 1px solid var(--line); font-size: 1.3rem; margin: 0 0 .8rem; padding-bottom: .48rem; }
+h3 { font-size: 1.02rem; margin: 0 0 .32rem; }
+p { margin: 0 0 .75rem; }
+p:last-child { margin-bottom: 0; }
+section { margin-top: 2.35rem; scroll-margin-top: 1rem; }
+article + article { margin-top: 1.4rem; }
+.venue-label { display: inline-block; background: #e8f2f5; color: #225f72; vertical-align: .09em; font-size: .73rem; border-radius: .18rem; padding: .14em .5em; margin-right: .25rem; }
+.byline, .venue { color: var(--muted); font-size: .94rem; margin: 0 0 .2rem; }
+.venue { margin-bottom: .55rem; }
+.links { display: flex; flex-wrap: wrap; gap: .12rem 1rem; font-size: .93rem; }
+.honors { margin: 0 0 .75rem; padding-inline-start: 1.25rem; }
+.honors li + li { margin-top: .2rem; }
+@media (max-width: 44rem) {
+  .layout { display: block; padding-top: 1.7rem; }
+  .profile { display: none; }
+  .github-nav { display: list-item; }
+  .nav-links { padding-block: .75rem; }
+  section { margin-top: 1.9rem; }
+}
 @media print {
-  main { max-width: none; padding: 0; }
-  nav { display: none; }
+  .layout { display: block; padding: 0; }
+  .masthead, .profile, .skip-link { display: none; }
   article { break-inside: avoid; }
 }

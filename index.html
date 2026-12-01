@@ -8,30 +8,50 @@
   <link rel="canonical" href="https://wtz2333.github.io/">
   <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-  <main>
-    <header>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="masthead">
+    <nav class="container" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="home-link" href="#top">Home</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#open-source">Open Source</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li class="github-nav"><a href="https://github.com/wtz2333">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container layout">
+    <aside class="profile" aria-label="Profile">
+      <h2>Tianzhu Wang</h2>
+      <p>M.S. student in Data Science<br>University of Science and Technology of China</p>
+      <ul class="profile-links">
+        <li><a href="https://github.com/wtz2333">GitHub</a></li>
+        <li><a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni</a></li>
+      </ul>
+    </aside>
+
+    <main id="main">
       <h1>Tianzhu Wang</h1>
-      <p class="affiliation">M.S. student in Data Science, University of Science and Technology of China</p>
-      <nav aria-label="Profile and page links">
-        <ul class="links">
-          <li><a href="https://github.com/wtz2333">GitHub</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#open-source">Open Source</a></li>
-          <li><a href="#experience">Experience</a></li>
-        </ul>
-      </nav>
-      <p>My research focuses on inference systems for <strong>interactive world models</strong> and <strong>streaming video generation</strong>. I am interested in how runtime design, scheduling, and memory management can sustain real-time generation over long sessions.</p>
-      <p>I am a <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni committer</a> working on world model integration and streaming. Before USTC, I earned my B.S. in Computer Science from Shandong University.</p>
-    </header>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>I am an M.S. student in Data Science at the <strong>University of Science and Technology of China</strong>. Before USTC, I earned my B.S. in Computer Science from <strong>Shandong University</strong>.</p>
+        <p>I am a <a href="https://docs.vllm.ai/projects/vllm-omni/en/latest/community/governance/#active-committers">vLLM-Omni committer</a> working on world model integration and streaming.</p>
+      </section>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research Interests</h2>
+        <p>I work on inference systems for <strong>interactive world models</strong> and <strong>streaming video generation</strong>. I am interested in how runtime design, scheduling, and memory management can sustain real-time generation over long sessions.</p>
+      </section>
 
     <section id="publications" aria-labelledby="publications-heading">
-      <h2 id="publications-heading">Publications</h2>
+      <h2 id="publications-heading">Selected Publications</h2>
       <article>
-        <h3><a href="https://doi.org/10.12263/DZXB.20250461">Efficient Caching Algorithm for Retrieval Augmented Generation Systems on Edge Devices</a></h3>
+        <h3><span class="venue-label">Journal</span> Efficient Caching Algorithm for Retrieval Augmented Generation Systems on Edge Devices</h3>
         <p class="byline">Huiyou Zhan, Hongqiu Ni, Haisheng Tan, <strong>Tianzhu Wang</strong>, Xiangyang Li</p>
         <p class="venue"><cite>Acta Electronica Sinica</cite>, 53(12): 4444–4459, 2025.</p>
         <p>We present BP-Cache, an online caching algorithm for vector retrieval in edge RAG systems.</p>
+        <ul class="links" aria-label="Publication resources"><li><a href="https://doi.org/10.12263/DZXB.20250461">Paper</a></li></ul>
       </article>
     </section>
 
@@ -76,6 +96,7 @@
       </ul>
       <p>Team project: <a href="https://github.com/wtz2333/SDU-TCS_XCPC_template">SDU-TCS competitive programming handbook</a>.</p>
     </section>
-  </main>
+    </main>
+  </div>
 </body>
 </html>
