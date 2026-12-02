@@ -9,7 +9,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; color: var(--text); background: #fff; }
-.container { max-width: 79rem; margin-inline: auto; padding-inline: clamp(1.15rem, 4vw, 3rem); }
+.container { max-width: 73rem; margin-inline: auto; padding-inline: clamp(1.15rem, 4vw, 3rem); }
 a { color: var(--link); text-underline-offset: .14em; }
 a:hover { color: #17475a; text-decoration-thickness: .13em; }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: .2em; }
@@ -24,19 +24,18 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: .2em; }
 .layout { display: grid; grid-template-columns: minmax(9.5rem, 12rem) minmax(0, 48rem); align-items: start; gap: clamp(2rem, 5vw, 4rem); padding-block: 2.25rem 4.75rem; }
 .profile { padding-top: .26rem; font-size: .89rem; color: var(--muted); }
 .profile h2 { border: 0; padding: 0; color: var(--heading); font-size: 1.06rem; margin: 0 0 .45rem; }
-.profile p { margin: 0 0 1.05rem; }
+.profile p { margin: 0; }
+.profile-links { margin-top: .85rem; scroll-margin-top: 1rem; }
 .profile-links li + li { margin-top: .35rem; }
 .profile-links a { text-decoration: none; }
 .profile-links a:hover { text-decoration: underline; }
-.github-nav { display: none; }
 .profile-avatar { display: block; inline-size: 4rem; block-size: 4rem; margin-bottom: .75rem; border-radius: 50%; object-fit: cover; background: #f4f6f7; border: 1px solid var(--line); }
 .identity-cv { display: inline-block; margin-top: .18rem; font-size: .92rem; }
-.profile-contact { margin-top: 1.1rem; padding-top: .85rem; border-top: 1px solid var(--line); }
-.profile-contact h3 { margin: 0 0 .42rem; font-size: .93rem; }
-.contact-details { display: grid; gap: .3rem; margin: 0; }
-.contact-details > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .05rem .45rem; min-width: 0; }
-.contact-details dt { color: var(--muted); }
-.contact-details dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.contact-label { font-weight: 600; }
+.profile-links li { overflow-wrap: anywhere; }
+.page-heading + section { margin-top: 1.55rem; }
+.research-topics { margin: 0; padding-inline-start: 1.3rem; }
+.research-topics li + li { margin-top: .36rem; }
 h1, h2, h3 { color: var(--heading); line-height: 1.27; }
 h1 { font-size: clamp(1.7rem, 4vw, 2rem); margin: 0; letter-spacing: -.018em; }
 h2 { border-bottom: 1px solid var(--line); font-size: 1.3rem; margin: 0 0 .8rem; padding-bottom: .48rem; }
@@ -52,12 +51,13 @@ article + article { margin-top: 1.4rem; }
 .honors { margin: 0 0 .75rem; padding-inline-start: 1.25rem; }
 .honors li + li { margin-top: .2rem; }
 @media (max-width: 44rem) {
-  .layout { display: block; padding-top: 1.7rem; }
-  .profile { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: .9rem; align-items: start; padding: 0 0 1rem; margin: 0 0 1.15rem; border-bottom: 1px solid var(--line); }
-  .profile-bio { display: none; }
+  .layout { display: block; padding-top: 1.45rem; }
+  .profile { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); column-gap: .9rem; row-gap: .65rem; align-items: center; padding: 0 0 1rem; margin: 0 0 1.2rem; border-bottom: 1px solid var(--line); }
   .profile-avatar { inline-size: 3.5rem; block-size: 3.5rem; margin: 0; }
-  .profile-contact { margin: 0; padding: 0; border: 0; }
-  .github-nav { display: list-item; }
+  .profile-bio { min-width: 0; }
+  .profile-bio h2 { margin-bottom: .2rem; }
+  .profile-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .15rem 1rem; margin-top: 0; }
+  .profile-links li + li { margin-top: 0; }
   .nav-links { padding-block: .75rem; }
   section { margin-top: 1.9rem; }
 }
